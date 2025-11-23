@@ -1,0 +1,57 @@
+:root {
+  --bs-primary: #f4623a;
+  --bs-primary-rgb: 244, 98, 58;
+}
+
+.btn-primary {
+  --bs-btn-bg: #f4623a;
+  --bs-btn-border-color: #f4623a;
+  --bs-btn-hover-bg: #d94c25;
+  --bs-btn-hover-border-color: #d94c25;
+}
+
+.text-primary {
+  color: #f4623a !important;
+}
+
+
+hr.divider {
+  height: 0.2rem;
+  max-width: 3.25rem;
+  margin: 1.5rem auto;
+  background-color: #f4623a;
+  opacity: 1;
+}
+
+
+header.masthead {
+  padding-top: 10rem;
+  padding-bottom: calc(10rem - 4.5rem);
+  background: linear-gradient(
+      to bottom,
+      rgba(92, 77, 66, 0.8) 0%,
+      rgba(92, 77, 66, 0.8) 100%
+    ),
+    url("https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8YWdlbmN5fGVufDB8fDB8fHww");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-size: cover;
+  height: 100vh;
+  min-height: 40rem;
+}
+
+
+.portfolio-box {
+  display: block;
+  position: relative;
+  overflow: hidden;
+}
+.portfolio-box img {
+  transition: transform 0.2s ease-in-out;
+  width: 100%;
+}
+.portfolio-box:hover img {
+  transform: scale(1.1);
+  opacity: 0.3;
+}
